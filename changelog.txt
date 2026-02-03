@@ -1,0 +1,70 @@
+# **Changelog - Pedidos por WhatsApp**  
+
+## **v1.2.1 - (Última actualización) 🚀**  
+### 🔹 **Correccion de errores**  
+- **Se corrigió un error donde, al hacer clic en el botón, este no funcionaba correctamente después de actualizar WordPress. 
+
+## **v1.2.0 - 🚀**  
+### 🔹 **Nuevas funcionalidades**  
+- **Configuración del número de WhatsApp**: Ahora el usuario puede modificar el número de teléfono desde el backend.  
+- **Personalización del mensaje**: Se agregó la opción para editar tanto el **mensaje inicial** como el **mensaje final** desde la configuración del plugin.  
+- **Formato de números**: Ahora los precios y el total se muestran con separadores de miles (Ejemplo: `1.000` en lugar de `1000`).  
+
+### ✅ **Correcciones**  
+- **Solucionado**: Ahora el número de WhatsApp se guarda correctamente en la configuración.  
+- **Solucionado**: El mensaje inicial y final ahora se reflejan correctamente en el pedido.  
+
+---
+
+## **v1.1.2 - Mejoras en funcionalidad y enlaces**  
+### 🔹 **Mejoras**  
+- Se agregó un enlace en la lista de plugins de WordPress que lleva directamente a la configuración del plugin.  
+- Se añadió una **sección de ayuda** en la configuración explicando cómo funciona el plugin y cómo agregar el botón en cualquier parte del sitio.  
+- Ahora el plugin reconoce automáticamente enlaces con `href="#enviarpedidowsp"` y envía el pedido a WhatsApp. *(Nota: En algunos casos, es necesario agregar `id="enviarpedidowsp"` para que funcione correctamente).*  
+
+### ✅ **Correcciones**  
+- **Corregido**: Se eliminó el subtotal del mensaje de WhatsApp, mostrando solo el total final.  
+- **Corregido**: Se optimizó el formato del total para que no incluya etiquetas HTML innecesarias.  
+
+---
+
+## **v1.1.1 - Corrección de formato en precios y total**  
+### ✅ **Correcciones**  
+- **Solucionado**: Los precios de los productos ahora se muestran correctamente en WhatsApp sin etiquetas HTML.  
+- **Solucionado**: El total del pedido ahora aparece con el formato adecuado y sin errores de visualización.  
+
+---
+
+## **v1.1.0 - Implementación de la Configuración en el Backend 🛠️**  
+### 🔹 **Nuevas funcionalidades**  
+- Se agregó una **página de configuración en el backend** que permite:  
+  - Editar el **mensaje inicial** del pedido.  
+  - Editar el **mensaje final** del pedido.  
+
+### ✅ **Correcciones**  
+- **Corregido**: Ahora los mensajes configurados en el backend se reflejan correctamente en el mensaje de WhatsApp.  
+
+---
+
+## **v1.0.2 - Correcciones en la generación del mensaje de WhatsApp**  
+### ✅ **Correcciones**  
+- **Corregido**: El mensaje de WhatsApp ahora incluye correctamente los productos, cantidades y precios.  
+- **Corregido**: Se eliminó el problema de etiquetas HTML en los precios.  
+
+---
+
+## **v1.0.1 - Mejoras en compatibilidad y botones**  
+### 🔹 **Mejoras**  
+- Se optimizó la compatibilidad del botón con distintos temas de WordPress.  
+- Se agregó la opción de usar `id="enviarpedidowsp"` en cualquier botón del sitio para enviar el pedido por WhatsApp.  
+
+---
+
+## **v1.0.0 - Primera versión estable 🎉**  
+### 🎯 **Funciones principales**  
+- Generación automática de un **enlace de WhatsApp** con los productos en el carrito y el total del pedido.  
+- Compatible con **WooCommerce**.  
+- Permite agregar un botón con el siguiente código:  
+  <button id="enviarpedidowsp">Enviar pedido por WhatsApp</button>
+
+- Soporte para agregar el ID a otros botones de la plantilla.  
